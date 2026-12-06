@@ -8,7 +8,7 @@
 **MicroYOLO** is a lightweight, single-stage object detection model built completely **from scratch in PyTorch**—without relying on high-level detection frameworks (`ultralytics`, `detectron2`, or `torchvision` detection models). Inspired by the core design of YOLOv1, it predicts bounding boxes and objectness confidence scores directly on a $14 \times 14$ spatial grid to localize footballs in live match imagery using only **688,917 trainable parameters**.
 
 <p align="center">
-  <img src="assets/inference_demo.png" alt="MicroYOLO Real-World Match Detection Demo" width="75%">
+  <img src="assets/match_demo.png" alt="MicroYOLO Real-World Match Detection Demo" width="75%">
   <br>
   <em>Out-of-distribution match inference using aspect-ratio-preserving letterbox padding (448×448) and custom NMS — detecting the ball in motion with <strong>0.49 confidence</strong>.</em>
 </p>
@@ -101,7 +101,7 @@ Evaluated on the held-out **Test Set (`87` images)** with `conf_threshold = 0.35
 ```text
 MicroYOLO-Football-Detection/
 ├── assets/
-│   ├── inference_demo.png       # Out-of-distribution match inference (Hero Banner)
+│   ├── match_demo.png           # Out-of-distribution match inference (Hero Banner)
 │   ├── loss_curves.png          # Training vs. validation loss plot
 │   └── test_predictions.png     # Qualitative grid on test split
 ├── micro_yolo.ipynb             # Full training, evaluation & inference notebook
